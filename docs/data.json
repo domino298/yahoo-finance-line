@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:02:38.445853+00:00",
+  "generated_at": "2026-12-07T20:44:54.972966+00:00",
   "quote_time": "2026-12-07T06:30:00+00:00",
   "default_up_threshold_percent": 5.0,
   "default_down_threshold_percent": -5.0,
@@ -287,7 +287,7 @@
           "rate": "+0.42%",
           "change_percent": 0.4242424242424243,
           "currency": "JPY",
-          "quote_time": "2026-12-07T06:24:00+00:00",
+          "quote_time": "2026-12-07T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -1537,7 +1537,7 @@
           "rate": "-1.06%",
           "change_percent": -1.0602678571428572,
           "currency": "JPY",
-          "quote_time": "2026-12-07T06:24:00+00:00",
+          "quote_time": "2026-12-07T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -2370,13 +2370,13 @@
         {
           "symbol": "8931224C",
           "name": "SBI・S・米国高配当株式ファンド(年4回決算型)",
-          "price": 13463.0,
-          "previous_close": 13464.0,
-          "change": "-1.00",
-          "rate": "-0.01%",
-          "change_percent": -0.007427213309566251,
+          "price": 13497.0,
+          "previous_close": 13463.0,
+          "change": "+34.00",
+          "rate": "+0.25%",
+          "change_percent": 0.2525440095075392,
           "currency": "JPY",
-          "quote_time": "2026-12-04T06:30:00+00:00",
+          "quote_time": "2026-12-07T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -5435,7 +5435,7 @@
           "rate": "+0.52%",
           "change_percent": 0.5190952910641453,
           "currency": "JPY",
-          "quote_time": "2026-12-07T06:24:00+00:00",
+          "quote_time": "2026-12-07T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -5737,14 +5737,14 @@
         {
           "symbol": "KXIAY",
           "name": "キオクシアホールディングス(株)",
-          "price": 6.78,
-          "previous_close": 6.67,
-          "change": "+0.11",
-          "rate": "+1.65%",
-          "change_percent": 1.649175412293858,
+          "price": 6.03,
+          "previous_close": 6.76,
+          "change": "-0.73",
+          "rate": "-10.80%",
+          "change_percent": -10.798816568047332,
           "currency": "USD",
-          "quote_time": "2026-12-04T21:00:00+00:00",
-          "alert_direction": null,
+          "quote_time": "2026-12-07T20:18:06+00:00",
+          "alert_direction": "down",
           "warning": "",
           "error": ""
         }
