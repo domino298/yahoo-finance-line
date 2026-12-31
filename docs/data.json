@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:10:22.242379+00:00",
+  "generated_at": "2026-12-31T05:37:03.348229+00:00",
   "quote_time": "2026-12-30T06:30:00+00:00",
   "default_up_threshold_percent": 5.0,
   "default_down_threshold_percent": -5.0,
@@ -105,7 +105,7 @@
           "rate": "+1.85%",
           "change_percent": 1.8518518518518516,
           "currency": "JPY",
-          "quote_time": "2026-12-30T06:19:00+00:00",
+          "quote_time": "2026-12-30T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -287,7 +287,7 @@
           "rate": "+2.77%",
           "change_percent": 2.769230769230769,
           "currency": "JPY",
-          "quote_time": "2026-12-30T02:27:00+00:00",
+          "quote_time": "2026-12-30T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -2370,13 +2370,13 @@
         {
           "symbol": "8931224C",
           "name": "SBI・S・米国高配当株式ファンド(年4回決算型)",
-          "price": 13357.0,
-          "previous_close": 13248.0,
-          "change": "+109.00",
-          "rate": "+0.82%",
-          "change_percent": 0.8227657004830918,
+          "price": 13377.0,
+          "previous_close": 13357.0,
+          "change": "+20.00",
+          "rate": "+0.15%",
+          "change_percent": 0.14973422175638243,
           "currency": "JPY",
-          "quote_time": "2026-12-29T06:30:00+00:00",
+          "quote_time": "2026-12-30T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -5435,7 +5435,7 @@
           "rate": "+0.37%",
           "change_percent": 0.36710719530102787,
           "currency": "JPY",
-          "quote_time": "2026-12-30T06:13:00+00:00",
+          "quote_time": "2026-12-30T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -5603,7 +5603,7 @@
           "rate": "+0.05%",
           "change_percent": 0.05104645227156713,
           "currency": "JPY",
-          "quote_time": "2026-12-30T04:30:00+00:00",
+          "quote_time": "2026-12-30T06:30:00+00:00",
           "alert_direction": null,
           "warning": "",
           "error": ""
@@ -5737,14 +5737,14 @@
         {
           "symbol": "KXIAY",
           "name": "キオクシアホールディングス(株)",
-          "price": 5.16,
-          "previous_close": 5.44,
-          "change": "-0.28",
-          "rate": "-5.15%",
-          "change_percent": -5.147058823529416,
+          "price": 5.4,
+          "previous_close": 5.16,
+          "change": "+0.24",
+          "rate": "+4.65%",
+          "change_percent": 4.651162790697678,
           "currency": "USD",
-          "quote_time": "2026-12-29T21:00:00+00:00",
-          "alert_direction": "down",
+          "quote_time": "2026-12-30T21:00:00+00:00",
+          "alert_direction": null,
           "warning": "",
           "error": ""
         }
